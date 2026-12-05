@@ -1,0 +1,295 @@
+{
+ "generated_utc": "2026-12-05T13:45:00+00:00",
+ "baseline_days": 30,
+ "stories": [
+  {
+   "iso": "CU",
+   "name": "Kuba",
+   "text": "Cuba Boosts Persecution of Pastors as Christmas Season Arrives"
+  },
+  {
+   "iso": "US-AZ",
+   "name": "Arizona (USA)",
+   "text": "Trump Attends Semiconductor Groundbreaking In Arizona"
+  },
+  {
+   "iso": "US-MD",
+   "name": "Maryland (USA)",
+   "text": "Former CPD officer sues police department"
+  },
+  {
+   "iso": "SY",
+   "name": "Syria",
+   "text": "Syria Two Years After Assad's Fall: The Plight of Christian, Alawite, Druze and Kurdish Communities"
+  }
+ ],
+ "titles": {
+  "CU": [
+   "Cuba Boosts Persecution of Pastors as Christmas Season Arrives",
+   "Canadian pilot flying with dog drops leaflets over Havana calling for free elections",
+   "Cubans are suffering, the Church can help, why is the government resisting?",
+   "Cuba's Foreign Ministry Insists Aerial Incursion Over Havana Must Face Consequences"
+  ],
+  "US-AZ": [
+   "Trump Attends Semiconductor Groundbreaking In Arizona",
+   "US Supreme Court refuses to halt execution of Fort Hood gunman",
+   "John Bolton to be sentenced for mishandling documents",
+   "Suspect arrested weeks after Tempe after-party shooting left 3 wounded"
+  ],
+  "US-MD": [
+   "Former CPD officer sues police department",
+   "Baltimore police probing vandalism of annual Chanukah display as hate crime",
+   "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+   "John bolton sentenced to months"
+  ],
+  "SY": [
+   "Syria Two Years After Assad's Fall: The Plight of Christian, Alawite, Druze and Kurdish Communities",
+   "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news",
+   "Syria's Navy Chief Killed in Saudi Arabia",
+   "Why Is The NYT Ignoring Successful Houthi Strikes?"
+  ]
+ },
+ "markets": [
+  {
+   "label": "NASDAQ",
+   "price": 24186.78,
+   "change_pct": -2.37,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-05T13:44:22+00:00"
+  },
+  {
+   "label": "S&P500",
+   "price": 7297.07,
+   "change_pct": -1.47,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-05T13:44:22+00:00"
+  },
+  {
+   "label": "WIG20",
+   "price": 4184.22,
+   "change_pct": 0.57,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-05T13:44:22+00:00"
+  },
+  {
+   "label": "CDPR",
+   "price": 285.7,
+   "change_pct": 1.75,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-05T13:44:22+00:00"
+  }
+ ],
+ "markets_errors": [],
+ "scores": [
+  {
+   "iso": "CU",
+   "articles": 146,
+   "z": 4.02,
+   "ratio": 2.78,
+   "level": 2
+  },
+  {
+   "iso": "US-AZ",
+   "articles": 250,
+   "z": 2.73,
+   "ratio": 1.91,
+   "level": 1
+  },
+  {
+   "iso": "US-MD",
+   "articles": 179,
+   "z": 2.18,
+   "ratio": 1.74,
+   "level": 1
+  },
+  {
+   "iso": "NC",
+   "articles": 6,
+   "z": 2.88,
+   "ratio": 4.38,
+   "level": 0
+  },
+  {
+   "iso": "TN",
+   "articles": 19,
+   "z": 2.5,
+   "ratio": 1.97,
+   "level": 0
+  },
+  {
+   "iso": "NR",
+   "articles": 4,
+   "z": 2.46,
+   "ratio": 2.98,
+   "level": 0
+  },
+  {
+   "iso": "GF",
+   "articles": 4,
+   "z": 2.14,
+   "ratio": 3.16,
+   "level": 0
+  },
+  {
+   "iso": "SY",
+   "articles": 119,
+   "z": 1.89,
+   "ratio": 1.69,
+   "level": 0
+  },
+  {
+   "iso": "MQ",
+   "articles": 2,
+   "z": 1.73,
+   "ratio": 2.29,
+   "level": 0
+  },
+  {
+   "iso": "US-WA",
+   "articles": 159,
+   "z": 1.73,
+   "ratio": 1.58,
+   "level": 0
+  },
+  {
+   "iso": "GH",
+   "articles": 200,
+   "z": 1.7,
+   "ratio": 1.57,
+   "level": 0
+  },
+  {
+   "iso": "MG",
+   "articles": 9,
+   "z": 1.66,
+   "ratio": 1.81,
+   "level": 0
+  },
+  {
+   "iso": "US-TX",
+   "articles": 784,
+   "z": 1.66,
+   "ratio": 1.41,
+   "level": 0
+  },
+  {
+   "iso": "US-ID",
+   "articles": 69,
+   "z": 1.65,
+   "ratio": 1.55,
+   "level": 0
+  },
+  {
+   "iso": "GD",
+   "articles": 14,
+   "z": 1.61,
+   "ratio": 1.7,
+   "level": 0
+  },
+  {
+   "iso": "US-MN",
+   "articles": 195,
+   "z": 1.6,
+   "ratio": 1.42,
+   "level": 0
+  },
+  {
+   "iso": "SH",
+   "articles": 1,
+   "z": 1.46,
+   "ratio": 1.98,
+   "level": 0
+  },
+  {
+   "iso": "VU",
+   "articles": 13,
+   "z": 1.46,
+   "ratio": 1.74,
+   "level": 0
+  },
+  {
+   "iso": "US-VA",
+   "articles": 195,
+   "z": 1.39,
+   "ratio": 1.31,
+   "level": 0
+  },
+  {
+   "iso": "CI",
+   "articles": 9,
+   "z": 1.36,
+   "ratio": 1.52,
+   "level": 0
+  },
+  {
+   "iso": "US-MT",
+   "articles": 68,
+   "z": 1.34,
+   "ratio": 1.31,
+   "level": 0
+  },
+  {
+   "iso": "US-IN",
+   "articles": 109,
+   "z": 1.32,
+   "ratio": 1.38,
+   "level": 0
+  },
+  {
+   "iso": "PK",
+   "articles": 441,
+   "z": 1.28,
+   "ratio": 1.43,
+   "level": 0
+  },
+  {
+   "iso": "AO",
+   "articles": 14,
+   "z": 1.28,
+   "ratio": 1.56,
+   "level": 0
+  },
+  {
+   "iso": "US-KS",
+   "articles": 123,
+   "z": 1.28,
+   "ratio": 1.51,
+   "level": 0
+  },
+  {
+   "iso": "XK",
+   "articles": 9,
+   "z": 1.24,
+   "ratio": 1.57,
+   "level": 0
+  },
+  {
+   "iso": "SE",
+   "articles": 65,
+   "z": 1.22,
+   "ratio": 1.33,
+   "level": 0
+  },
+  {
+   "iso": "GT",
+   "articles": 21,
+   "z": 1.21,
+   "ratio": 1.53,
+   "level": 0
+  },
+  {
+   "iso": "BM",
+   "articles": 25,
+   "z": 1.2,
+   "ratio": 1.43,
+   "level": 0
+  },
+  {
+   "iso": "TJ",
+   "articles": 14,
+   "z": 1.18,
+   "ratio": 1.55,
+   "level": 0
+  }
+ ]
+}
