@@ -1,0 +1,295 @@
+{
+ "generated_utc": "2026-12-12T19:45:00+00:00",
+ "baseline_days": 30,
+ "stories": [
+  {
+   "iso": "RS",
+   "name": "Serbia",
+   "text": "Huge blast at explosives factory wrecks town and leaves several people dead"
+  },
+  {
+   "iso": "US-WI",
+   "name": "Wisconsin (USA)",
+   "text": "2 dead, including 19-year-old suspect, in shooting at Islamic center in Milwaukee: police"
+  },
+  {
+   "iso": "US-FL",
+   "name": "Floryda (USA)",
+   "text": "\"Three priorities, one shared focus\": US Embassy outlines economic growth, energy security, innovation agenda for G20 Summit"
+  },
+  {
+   "iso": "US-OK",
+   "name": "Oklahoma (USA)",
+   "text": "'Huge economic driver' : Oklahoma competes to host proposed new military base"
+  }
+ ],
+ "titles": {
+  "RS": [
+   "Huge blast at explosives factory wrecks town and leaves several people dead",
+   "At least 11 dead and 1,700 hurt after explosives factory levelled by blast",
+   "Serbia factory blast dead injured as authorities evacuate residents baric article",
+   "Three Decades of Explosions and Tragedies in Serbia’s Defence Industry"
+  ],
+  "US-WI": [
+   "2 dead, including 19-year-old suspect, in shooting at Islamic center in Milwaukee: police",
+   "Milwaukee Mosque Shooting: Latest News and Updates 2026",
+   "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
+   "Police responding to shooting at Milwaukee Islamic center. At least 1 person is dead"
+  ],
+  "US-FL": [
+   "\"Three priorities, one shared focus\": US Embassy outlines economic growth, energy security, innovation agenda for G20 Summit",
+   "‘No pulse’: Miami plastic surgeon testifies after patient’s medical emergency",
+   "\"Close as it's ever been\": US Envoy Sergio Gor on India-US trade deal, says Trump \"big fan\" of PM Modi",
+   "What's New in Daytona Beach for 2027: Hotels, Events and Experiences"
+  ],
+  "US-OK": [
+   "'Huge economic driver' : Oklahoma competes to host proposed new military base",
+   "Murder case dropped against freed former Oklahoma death row prisoner featured in 'The Innocent Man'",
+   "Oklahoma City nonprofit breaks ground on medical respite facility for unhoused patients",
+   "Oklahoma land board cancels vote on Google-backed wind farm project in Cimarron County"
+  ]
+ },
+ "markets": [
+  {
+   "label": "NASDAQ",
+   "price": 23587.96,
+   "change_pct": 1.09,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-12T20:04:34+00:00"
+  },
+  {
+   "label": "S&P500",
+   "price": 7066.17,
+   "change_pct": 0.28,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-12T20:04:34+00:00"
+  },
+  {
+   "label": "WIG20",
+   "price": 4007.53,
+   "change_pct": -1.53,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-12T20:04:34+00:00"
+  },
+  {
+   "label": "CDPR",
+   "price": 295.3,
+   "change_pct": 1.27,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-12T20:04:34+00:00"
+  }
+ ],
+ "markets_errors": [],
+ "scores": [
+  {
+   "iso": "RS",
+   "articles": 125,
+   "z": 6.9,
+   "ratio": 13.08,
+   "level": 2
+  },
+  {
+   "iso": "US-WI",
+   "articles": 266,
+   "z": 3.69,
+   "ratio": 3.1,
+   "level": 2
+  },
+  {
+   "iso": "CS",
+   "articles": 3,
+   "z": 4.21,
+   "ratio": 4.91,
+   "level": 0
+  },
+  {
+   "iso": "MG",
+   "articles": 15,
+   "z": 2.87,
+   "ratio": 3.49,
+   "level": 0
+  },
+  {
+   "iso": "YT",
+   "articles": 2,
+   "z": 2.65,
+   "ratio": 3.68,
+   "level": 0
+  },
+  {
+   "iso": "LS",
+   "articles": 16,
+   "z": 2.48,
+   "ratio": 5.21,
+   "level": 0
+  },
+  {
+   "iso": "IM",
+   "articles": 1,
+   "z": 2.38,
+   "ratio": 2.93,
+   "level": 0
+  },
+  {
+   "iso": "GI",
+   "articles": 10,
+   "z": 2.14,
+   "ratio": 2.81,
+   "level": 0
+  },
+  {
+   "iso": "GP",
+   "articles": 3,
+   "z": 2.12,
+   "ratio": 2.81,
+   "level": 0
+  },
+  {
+   "iso": "KM",
+   "articles": 2,
+   "z": 2.09,
+   "ratio": 2.39,
+   "level": 0
+  },
+  {
+   "iso": "MS",
+   "articles": 1,
+   "z": 1.87,
+   "ratio": 2.09,
+   "level": 0
+  },
+  {
+   "iso": "US-FL",
+   "articles": 445,
+   "z": 1.87,
+   "ratio": 1.57,
+   "level": 0
+  },
+  {
+   "iso": "XK",
+   "articles": 19,
+   "z": 1.85,
+   "ratio": 3.86,
+   "level": 0
+  },
+  {
+   "iso": "US-OK",
+   "articles": 74,
+   "z": 1.85,
+   "ratio": 1.5,
+   "level": 0
+  },
+  {
+   "iso": "US-DE",
+   "articles": 33,
+   "z": 1.85,
+   "ratio": 1.62,
+   "level": 0
+  },
+  {
+   "iso": "ER",
+   "articles": 18,
+   "z": 1.83,
+   "ratio": 3.49,
+   "level": 0
+  },
+  {
+   "iso": "AL",
+   "articles": 36,
+   "z": 1.71,
+   "ratio": 2.37,
+   "level": 0
+  },
+  {
+   "iso": "LC",
+   "articles": 6,
+   "z": 1.71,
+   "ratio": 3.42,
+   "level": 0
+  },
+  {
+   "iso": "US-WY",
+   "articles": 44,
+   "z": 1.7,
+   "ratio": 1.51,
+   "level": 0
+  },
+  {
+   "iso": "BT",
+   "articles": 8,
+   "z": 1.57,
+   "ratio": 1.84,
+   "level": 0
+  },
+  {
+   "iso": "CK",
+   "articles": 7,
+   "z": 1.55,
+   "ratio": 2.45,
+   "level": 0
+  },
+  {
+   "iso": "US-PA",
+   "articles": 211,
+   "z": 1.54,
+   "ratio": 1.47,
+   "level": 0
+  },
+  {
+   "iso": "CZ",
+   "articles": 41,
+   "z": 1.48,
+   "ratio": 2.37,
+   "level": 0
+  },
+  {
+   "iso": "BF",
+   "articles": 13,
+   "z": 1.48,
+   "ratio": 3.05,
+   "level": 0
+  },
+  {
+   "iso": "US-KY",
+   "articles": 81,
+   "z": 1.43,
+   "ratio": 1.39,
+   "level": 0
+  },
+  {
+   "iso": "PS",
+   "articles": 105,
+   "z": 1.31,
+   "ratio": 1.78,
+   "level": 0
+  },
+  {
+   "iso": "BZ",
+   "articles": 28,
+   "z": 1.27,
+   "ratio": 1.66,
+   "level": 0
+  },
+  {
+   "iso": "MV",
+   "articles": 10,
+   "z": 1.27,
+   "ratio": 1.92,
+   "level": 0
+  },
+  {
+   "iso": "SI",
+   "articles": 7,
+   "z": 1.26,
+   "ratio": 1.76,
+   "level": 0
+  },
+  {
+   "iso": "AQ",
+   "articles": 6,
+   "z": 1.22,
+   "ratio": 1.86,
+   "level": 0
+  }
+ ]
+}
