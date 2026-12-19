@@ -1,0 +1,30 @@
+{
+ "NASDAQ": {
+  "label": "NASDAQ",
+  "price": 24888.18,
+  "change_pct": 1.92,
+  "source": "yahoo",
+  "fetched_utc": "2026-12-19T20:11:52+00:00"
+ },
+ "S&P500": {
+  "label": "S&P500",
+  "price": 7301.33,
+  "change_pct": 1.46,
+  "source": "yahoo",
+  "fetched_utc": "2026-12-19T20:11:52+00:00"
+ },
+ "CDPR": {
+  "label": "CDPR",
+  "price": 296.8,
+  "change_pct": 0.44,
+  "source": "yahoo",
+  "fetched_utc": "2026-12-19T20:11:52+00:00"
+ },
+ "WIG20": {
+  "label": "WIG20",
+  "price": 4041.7,
+  "change_pct": 0.78,
+  "source": "yahoo",
+  "fetched_utc": "2026-12-19T20:11:52+00:00"
+ }
+}

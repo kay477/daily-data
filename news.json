@@ -1,0 +1,295 @@
+{
+ "generated_utc": "2026-12-19T19:15:00+00:00",
+ "baseline_days": 30,
+ "stories": [
+  {
+   "iso": "US-NH",
+   "name": "New Hampshire (USA)",
+   "text": "Lancaster police ice agreement"
+  },
+  {
+   "iso": "SO",
+   "name": "Somalia",
+   "text": "Kenya's Duale slams extra-constitutional Speaker's remarks"
+  },
+  {
+   "iso": "CU",
+   "name": "Kuba",
+   "text": "Thousands Celebrate Jesus Every Week in Streets of Nairobi as Ex-DJ Launches Gospel Parties"
+  },
+  {
+   "iso": "US-MN",
+   "name": "Minnesota (USA)",
+   "text": "Inside the Mind of the Border Patrol Agent Who Shot a Chicago Protester"
+  }
+ ],
+ "titles": {
+  "US-NH": [
+   "Lancaster police ice agreement",
+   "Convicted hacker flagged as a flight risk leaves US as plane vanishes in New Hampshire, police say",
+   "N.H. pilot who sparked search after flying into Canada may be in Russia",
+   "New Hampshire Food Bank to receive $3.1 million through Feeding America’s largest-ever gift to end hunger"
+  ],
+  "SO": [
+   "Kenya's Duale slams extra-constitutional Speaker's remarks",
+   "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+   "Rubio determines Somali refugees without permanent residence can be deported",
+   "Ilhan Omar to be deported? Marco Rubio's latest move puts 4,400 Somalis at risk as US clears way for removal"
+  ],
+  "CU": [
+   "Thousands Celebrate Jesus Every Week in Streets of Nairobi as Ex-DJ Launches Gospel Parties",
+   "Cuba Sends Woman With HIV Back to Prison",
+   "Air Raid Alarm in Guantánamo Sparks Panic Among Residents",
+   "CNN's Erin Burnett Worries Any Cuba Operation Would Be Distraction From Epstein"
+  ],
+  "US-MN": [
+   "Inside the Mind of the Border Patrol Agent Who Shot a Chicago Protester",
+   "Minnesota republicans and democrats who rarely agree unite to override trump veto of epstein bill",
+   "Essentia, HealthPartners merger proposal meeting draws crowd to Brainerd",
+   "In farewell speech, Walz reflects on historic challenges, Minnesota unity"
+  ]
+ },
+ "markets": [
+  {
+   "label": "NASDAQ",
+   "price": 24888.18,
+   "change_pct": 1.92,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-19T20:11:52+00:00"
+  },
+  {
+   "label": "S&P500",
+   "price": 7301.33,
+   "change_pct": 1.46,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-19T20:11:52+00:00"
+  },
+  {
+   "label": "WIG20",
+   "price": 4041.7,
+   "change_pct": 0.78,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-19T20:11:52+00:00"
+  },
+  {
+   "label": "CDPR",
+   "price": 296.8,
+   "change_pct": 0.44,
+   "source": "yahoo",
+   "fetched_utc": "2026-12-19T20:11:52+00:00"
+  }
+ ],
+ "markets_errors": [],
+ "scores": [
+  {
+   "iso": "US-NH",
+   "articles": 64,
+   "z": 3.81,
+   "ratio": 3.01,
+   "level": 2
+  },
+  {
+   "iso": "SO",
+   "articles": 79,
+   "z": 2.59,
+   "ratio": 2.13,
+   "level": 1
+  },
+  {
+   "iso": "CU",
+   "articles": 114,
+   "z": 2.24,
+   "ratio": 2.2,
+   "level": 1
+  },
+  {
+   "iso": "US-MN",
+   "articles": 190,
+   "z": 2.22,
+   "ratio": 1.91,
+   "level": 1
+  },
+  {
+   "iso": "VE",
+   "articles": 95,
+   "z": 2.15,
+   "ratio": 1.9,
+   "level": 1
+  },
+  {
+   "iso": "RO",
+   "articles": 69,
+   "z": 2.05,
+   "ratio": 1.95,
+   "level": 1
+  },
+  {
+   "iso": "AW",
+   "articles": 10,
+   "z": 4.11,
+   "ratio": 5.8,
+   "level": 0
+  },
+  {
+   "iso": "GQ",
+   "articles": 11,
+   "z": 2.85,
+   "ratio": 5.3,
+   "level": 0
+  },
+  {
+   "iso": "RE",
+   "articles": 6,
+   "z": 2.3,
+   "ratio": 3.86,
+   "level": 0
+  },
+  {
+   "iso": "NU",
+   "articles": 2,
+   "z": 2.3,
+   "ratio": 2.53,
+   "level": 0
+  },
+  {
+   "iso": "TD",
+   "articles": 16,
+   "z": 2.05,
+   "ratio": 1.86,
+   "level": 0
+  },
+  {
+   "iso": "US-DE",
+   "articles": 32,
+   "z": 1.97,
+   "ratio": 1.71,
+   "level": 0
+  },
+  {
+   "iso": "MP",
+   "articles": 3,
+   "z": 1.96,
+   "ratio": 3.22,
+   "level": 0
+  },
+  {
+   "iso": "IO",
+   "articles": 1,
+   "z": 1.93,
+   "ratio": 2.54,
+   "level": 0
+  },
+  {
+   "iso": "US-HI",
+   "articles": 83,
+   "z": 1.83,
+   "ratio": 1.63,
+   "level": 0
+  },
+  {
+   "iso": "LC",
+   "articles": 6,
+   "z": 1.83,
+   "ratio": 3.69,
+   "level": 0
+  },
+  {
+   "iso": "GD",
+   "articles": 10,
+   "z": 1.81,
+   "ratio": 2.0,
+   "level": 0
+  },
+  {
+   "iso": "KN",
+   "articles": 4,
+   "z": 1.8,
+   "ratio": 2.8,
+   "level": 0
+  },
+  {
+   "iso": "KP",
+   "articles": 71,
+   "z": 1.79,
+   "ratio": 2.05,
+   "level": 0
+  },
+  {
+   "iso": "MU",
+   "articles": 19,
+   "z": 1.76,
+   "ratio": 2.83,
+   "level": 0
+  },
+  {
+   "iso": "NI",
+   "articles": 9,
+   "z": 1.7,
+   "ratio": 2.0,
+   "level": 0
+  },
+  {
+   "iso": "GY",
+   "articles": 31,
+   "z": 1.65,
+   "ratio": 1.72,
+   "level": 0
+  },
+  {
+   "iso": "TN",
+   "articles": 12,
+   "z": 1.61,
+   "ratio": 1.81,
+   "level": 0
+  },
+  {
+   "iso": "US-IN",
+   "articles": 86,
+   "z": 1.6,
+   "ratio": 1.42,
+   "level": 0
+  },
+  {
+   "iso": "KR",
+   "articles": 145,
+   "z": 1.52,
+   "ratio": 1.45,
+   "level": 0
+  },
+  {
+   "iso": "MC",
+   "articles": 9,
+   "z": 1.5,
+   "ratio": 1.78,
+   "level": 0
+  },
+  {
+   "iso": "MK",
+   "articles": 10,
+   "z": 1.49,
+   "ratio": 1.94,
+   "level": 0
+  },
+  {
+   "iso": "PA",
+   "articles": 20,
+   "z": 1.48,
+   "ratio": 1.47,
+   "level": 0
+  },
+  {
+   "iso": "AG",
+   "articles": 7,
+   "z": 1.45,
+   "ratio": 1.61,
+   "level": 0
+  },
+  {
+   "iso": "GU",
+   "articles": 11,
+   "z": 1.44,
+   "ratio": 1.43,
+   "level": 0
+  }
+ ]
+}
