@@ -1,0 +1,295 @@
+{
+ "generated_utc": "2027-01-02T11:45:00+00:00",
+ "baseline_days": 30,
+ "stories": [
+  {
+   "iso": "IR",
+   "name": "Iran",
+   "text": "Foreign Office staff withdrawn from Iran amid fears about security situation"
+  },
+  {
+   "iso": "AE",
+   "name": "ZEA",
+   "text": "Trump warns strikes on Iran not finished amid Burnham’s appeal for restraint"
+  },
+  {
+   "iso": "BH",
+   "name": "Bahrajn",
+   "text": "Iran planned to blast FENTANYL over 'population centers,' says Trump as alleged assassination plot declassified"
+  },
+  {
+   "iso": "SA",
+   "name": "Arabia Saudyjska",
+   "text": "US, Israel launch joint campaign against Iran as unpopular war intensifies again"
+  }
+ ],
+ "titles": {
+  "IR": [
+   "Foreign Office staff withdrawn from Iran amid fears about security situation",
+   "Burnham urged Trump to consider alternatives to military action against Iran",
+   "UK temporarily withdraws staff from Tehran embassy amid escalating tensions in region",
+   "US and Israel attack Iran again: What we know so far"
+  ],
+  "AE": [
+   "Trump warns strikes on Iran not finished amid Burnham’s appeal for restraint",
+   "Iran's leader reportedly targeted in US strikes as Tehran vows 'crushing and decisive response'",
+   "Flights To The Middle East: British Airways cancels Heathrow routes",
+   "Indian Consulate in Dubai condemns death of national in Nad Al Sheba incident, assures assistance to family"
+  ],
+  "BH": [
+   "Iran planned to blast FENTANYL over 'population centers,' says Trump as alleged assassination plot declassified",
+   "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+   "CAAM issues alert to Malaysian flight operators over Mideast risks",
+   "Bahrain defeats iranian aerial attacks"
+  ],
+  "SA": [
+   "US, Israel launch joint campaign against Iran as unpopular war intensifies again",
+   "Arabic Language Academy in Sharjah marks its first decade with landmark scholarly projects and an international presence in 21 countries",
+   "World Insights: 10 defining questions for the Middle East in 2027",
+   "As US, Israel resume strikes on Iran, what happens next?"
+  ]
+ },
+ "markets": [
+  {
+   "label": "NASDAQ",
+   "price": 24493.17,
+   "change_pct": -0.96,
+   "source": "yahoo",
+   "fetched_utc": "2027-01-02T11:44:57+00:00"
+  },
+  {
+   "label": "S&P500",
+   "price": 7265.61,
+   "change_pct": -0.9,
+   "source": "yahoo",
+   "fetched_utc": "2027-01-02T11:44:57+00:00"
+  },
+  {
+   "label": "WIG20",
+   "price": 4223.68,
+   "change_pct": -0.26,
+   "source": "yahoo",
+   "fetched_utc": "2027-01-02T11:44:57+00:00"
+  },
+  {
+   "label": "CDPR",
+   "price": 304.8,
+   "change_pct": -0.78,
+   "source": "yahoo",
+   "fetched_utc": "2027-01-02T11:44:57+00:00"
+  }
+ ],
+ "markets_errors": [],
+ "scores": [
+  {
+   "iso": "IR",
+   "articles": 1608,
+   "z": 6.14,
+   "ratio": 5.11,
+   "level": 2
+  },
+  {
+   "iso": "AE",
+   "articles": 218,
+   "z": 4.82,
+   "ratio": 3.34,
+   "level": 2
+  },
+  {
+   "iso": "BH",
+   "articles": 47,
+   "z": 3.87,
+   "ratio": 3.17,
+   "level": 2
+  },
+  {
+   "iso": "SA",
+   "articles": 291,
+   "z": 3.5,
+   "ratio": 2.75,
+   "level": 2
+  },
+  {
+   "iso": "IL",
+   "articles": 1255,
+   "z": 3.78,
+   "ratio": 2.5,
+   "level": 1
+  },
+  {
+   "iso": "QA",
+   "articles": 173,
+   "z": 2.71,
+   "ratio": 3.91,
+   "level": 1
+  },
+  {
+   "iso": "IQ",
+   "articles": 155,
+   "z": 2.59,
+   "ratio": 3.07,
+   "level": 1
+  },
+  {
+   "iso": "JO",
+   "articles": 73,
+   "z": 2.59,
+   "ratio": 2.38,
+   "level": 1
+  },
+  {
+   "iso": "MZ",
+   "articles": 45,
+   "z": 2.39,
+   "ratio": 4.46,
+   "level": 1
+  },
+  {
+   "iso": "KW",
+   "articles": 57,
+   "z": 2.04,
+   "ratio": 3.29,
+   "level": 1
+  },
+  {
+   "iso": "AG",
+   "articles": 25,
+   "z": 2.54,
+   "ratio": 5.02,
+   "level": 0
+  },
+  {
+   "iso": "AS",
+   "articles": 3,
+   "z": 1.86,
+   "ratio": 3.32,
+   "level": 0
+  },
+  {
+   "iso": "SZ",
+   "articles": 1,
+   "z": 1.85,
+   "ratio": 1.92,
+   "level": 0
+  },
+  {
+   "iso": "AQ",
+   "articles": 6,
+   "z": 1.6,
+   "ratio": 2.19,
+   "level": 0
+  },
+  {
+   "iso": "MV",
+   "articles": 25,
+   "z": 1.58,
+   "ratio": 3.81,
+   "level": 0
+  },
+  {
+   "iso": "IS",
+   "articles": 15,
+   "z": 1.57,
+   "ratio": 2.18,
+   "level": 0
+  },
+  {
+   "iso": "NP",
+   "articles": 63,
+   "z": 1.56,
+   "ratio": 1.86,
+   "level": 0
+  },
+  {
+   "iso": "NI",
+   "articles": 9,
+   "z": 1.49,
+   "ratio": 2.17,
+   "level": 0
+  },
+  {
+   "iso": "CU",
+   "articles": 584,
+   "z": 1.44,
+   "ratio": 6.87,
+   "level": 0
+  },
+  {
+   "iso": "AF",
+   "articles": 103,
+   "z": 1.42,
+   "ratio": 1.71,
+   "level": 0
+  },
+  {
+   "iso": "BI",
+   "articles": 6,
+   "z": 1.4,
+   "ratio": 2.33,
+   "level": 0
+  },
+  {
+   "iso": "GD",
+   "articles": 8,
+   "z": 1.39,
+   "ratio": 1.73,
+   "level": 0
+  },
+  {
+   "iso": "DK",
+   "articles": 35,
+   "z": 1.38,
+   "ratio": 1.36,
+   "level": 0
+  },
+  {
+   "iso": "EG",
+   "articles": 98,
+   "z": 1.33,
+   "ratio": 1.42,
+   "level": 0
+  },
+  {
+   "iso": "SR",
+   "articles": 3,
+   "z": 1.31,
+   "ratio": 1.71,
+   "level": 0
+  },
+  {
+   "iso": "OM",
+   "articles": 44,
+   "z": 1.25,
+   "ratio": 1.44,
+   "level": 0
+  },
+  {
+   "iso": "VC",
+   "articles": 3,
+   "z": 1.23,
+   "ratio": 1.56,
+   "level": 0
+  },
+  {
+   "iso": "US-DC",
+   "articles": 856,
+   "z": 1.22,
+   "ratio": 1.43,
+   "level": 0
+  },
+  {
+   "iso": "TW",
+   "articles": 84,
+   "z": 1.17,
+   "ratio": 1.44,
+   "level": 0
+  },
+  {
+   "iso": "RE",
+   "articles": 3,
+   "z": 1.16,
+   "ratio": 2.2,
+   "level": 0
+  }
+ ]
+}
